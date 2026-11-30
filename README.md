@@ -1,6 +1,6 @@
 # Comet Launcher translations
 
-Translations for the [Comet Launcher](https://github.com/CometClient/Launcher).
+Translations for the Comet Launcher.
 
 **You do not need to be a programmer to contribute here.** Every file is a list
 of labels and the text they should show. Edit the text, open a pull request,
@@ -85,15 +85,4 @@ node scripts/validate.mjs
 No install needed. It reports untranslated keys as notes (harmless) and
 structural problems as errors (the pull request will fail).
 
-## How this reaches the launcher
-
-`CometClient/Launcher` is private, so this repository is the public front door.
-
-When a change lands on `main`, the [sync workflow](.github/workflows/sync.yml)
-copies `locales/` into the launcher at `src/locales/` and commits it. From
-there it ships with the next release. You do not need to touch the launcher
-repository, and you do not need to ask anyone to copy anything across.
-
-That workflow needs a `LAUNCHER_TOKEN` secret — a fine-grained personal access
-token with `Contents: Read and write` on `CometClient/Launcher`. Maintainers
-set it once under **Settings → Secrets and variables → Actions**.
+MIT
