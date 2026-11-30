@@ -1,0 +1,416 @@
+// Comet Launcher translations
+//
+// language:  nl
+// revised:   2026-11-30
+// editor:    theo
+//
+// Keys are nested, and code addresses one by its dotted path, e.g.
+//   t('settings.window.fullscreen')
+//
+// This header is stripped before the file is loaded, so it is safe to
+// edit by hand. Please do not remove the three lines above it.
+{
+    "account": {
+        "none": "Nog geen account",
+        "signIn": "Inloggen",
+        "switch": "Account wisselen"
+    },
+    "ads": {
+        "badge": "Advertisement"
+    },
+    "boot": {
+        "loading": {
+            "accounts": "Accounts laden…",
+            "almostReady": "Bijna klaar…",
+            "library": "Bibliotheek voorbereiden…",
+            "starting": "Comet starten…"
+        }
+    },
+    "catalog": {
+        "curseforge": "CurseForge",
+        "modrinth": "Modrinth"
+    },
+    "channel": {
+        "beta": "Bèta-build",
+        "dev": "Ontwikkelmodus",
+        "stable": "Stabiel"
+    },
+    "common": {
+        "back": "Back",
+        "cancel": "Annuleren",
+        "create": "Maken",
+        "delete": "Verwijderen",
+        "import": "Importeren",
+        "pageOf": "Page {page} of {pages}",
+        "refresh": "Vernieuwen",
+        "save": "Opslaan",
+        "search": "Zoeken",
+        "pagination": {
+            "nextAria": "Next page",
+            "prevAria": "Previous page"
+        }
+    },
+    "error": {
+        "copyAria": "Copy error details",
+        "goHome": "Go home",
+        "reload": "Reload launcher",
+        "tryAgain": "Try again",
+        "generic": {
+            "subtitle": "An unexpected error stopped this page from loading.",
+            "title": "Something went wrong"
+        },
+        "stale": {
+            "subtitle": "The launcher updated while this screen was open.",
+            "title": "This page needs a reload"
+        }
+    },
+    "launch": {
+        "chooseHint": "Klik ergens om er een te kiezen.",
+        "chooseModpackAria": "Choose a modpack",
+        "createInstance": "Create an Instance",
+        "emptyModpacksTitle": "No Modpacks Yet",
+        "failed": "Launch failed.",
+        "modCount": "{count} mods",
+        "modCountShort": "mod(s)",
+        "noModpack": "Geen modpack gekozen",
+        "notPlayedYet": "not played yet",
+        "online": "online",
+        "play": "Spelen",
+        "preparing": "Preparing…",
+        "recentlyPlayed": "Onlangs gespeeld",
+        "servers": "Servers",
+        "stop": "Stop",
+        "yourModpacks": "Jouw modpacks"
+    },
+    "locale": {
+        "label": {
+            "de": "German",
+            "en": "English",
+            "es": "Spanish",
+            "fr": "French",
+            "ja": "Japanese",
+            "nl": "Dutch",
+            "pt-BR": "Portuguese",
+            "ru": "Russian"
+        }
+    },
+    "logs": {
+        "clear": "Clear",
+        "copyAll": "Copy everything",
+        "empty": "Nothing yet — press Play on the launch pad to start.",
+        "filterPlaceholder": "Filter output…",
+        "following": "Following",
+        "openFolder": "Open the log folder",
+        "paused": "Paused"
+    },
+    "mods": {
+        "changeVersion": "Change version",
+        "disable": "Disable",
+        "disabledBadge": "Off",
+        "enable": "Enable",
+        "install": "Install",
+        "installing": "Installing…",
+        "installLatest": "Install Latest",
+        "newModpack": "New modpack",
+        "pickVersion": "Pick a version",
+        "remove": "Remove",
+        "searching": "searching…",
+        "title": "Modpacks",
+        "browse": {
+            "filteredHint": "Only mods built for {loader} {version} are shown.",
+            "noBuildForVersion": "No build for {loader} {version} — pick a version from the history instead.",
+            "noResults": "Nothing matched",
+            "searchPlaceholder": "Search {loader} {version} mods…"
+        },
+        "category": {
+            "adventure": "Adventure",
+            "all": "All categories",
+            "decoration": "Decoration",
+            "equipment": "Equipment",
+            "food": "Food",
+            "library": "Library",
+            "magic": "Magic",
+            "misc": "Misc",
+            "mobs": "Mobs",
+            "optimization": "Optimization",
+            "storage": "Storage",
+            "technology": "Technology",
+            "utility": "Utility",
+            "worldgen": "World gen"
+        },
+        "community": {
+            "searchPlaceholder": "Search Modpacks…"
+        },
+        "curseforge": {
+            "needsKeyBodyMods": "Their search is key-only. Grab a free one from console.curseforge.com and paste it into Settings → General. Installing and importing CurseForge packs works without it.",
+            "needsKeyBodyPacks": "Their search is key-only — add a free key in Settings → General. Importing CurseForge zips works without one.",
+            "needsKeyTitle": "CurseForge needs an API key"
+        },
+        "detail": {
+            "addOwn": "Add your own",
+            "backAria": "Back to Modpacks",
+            "loading": "Loading modpack…",
+            "notFound": "That modpack is gone.",
+            "tab": {
+                "browse": "Browse",
+                "installed": "Installed ({count})",
+                "settings": "Settings"
+            }
+        },
+        "empty": {
+            "hint": "Create one, import a pack, or browse the community.",
+            "title": "No modpacks yet"
+        },
+        "installed": {
+            "emptyHint": "Browse or add your own jars.",
+            "emptyTitle": "No mods installed",
+            "loading": "Reading mods folder…",
+            "tab": "Installed"
+        },
+        "lastPlayed": {
+            "daysAgo": "played {days}d ago",
+            "never": "never played",
+            "today": "played today",
+            "yesterday": "played yesterday"
+        },
+        "tab": {
+            "community": "Premade Modpacks",
+            "mine": "Your Modpacks"
+        },
+        "updated": {
+            "daysAgo": "{days}d ago",
+            "monthsAgo": "{months}mo ago",
+            "today": "today",
+            "unknown": "unknown",
+            "yearsAgo": "{years}y ago",
+            "yesterday": "yesterday"
+        }
+    },
+    "nav": {
+        "captures": "Opnames",
+        "debug": "Debug",
+        "game": "Spel",
+        "launch": "Starten",
+        "launcher": "Launchpad",
+        "logs": "Logboeken",
+        "mods": "Modpacks",
+        "server": "Servers",
+        "settings": "Instellingen",
+        "soon": "Binnenkort",
+        "wardrobe": "Wardrobe"
+    },
+    "notFound": {
+        "backHome": "Back to Launch",
+        "subtitle": "That page doesn't exist — or hasn't been built yet.",
+        "title": "Nothing here"
+    },
+    "onboarding": {
+        "account": {
+            "laterHint": "You can always add accounts later in the sidebar.",
+            "signedInAs": "Signed in as {name}",
+            "signIn": "Sign in with Microsoft",
+            "signingIn": "Waiting for Microsoft…",
+            "subtitle": "Sign in with Microsoft to start playing.",
+            "title": "Add your account"
+        },
+        "done": {
+            "subtitle": "Everything below can be changed later in Settings.",
+            "title": "You're all set"
+        },
+        "import": {
+            "browse": "Browse for modpacks folder…",
+            "noPacks": "No packs found in this folder",
+            "packCount": "{count} pack(s)",
+            "pickerTitle": "Choose your modpacks or instances folder",
+            "scanning": "Looking for other launchers…",
+            "subtitle": "Link packs from other launchers — they stay on your drive, nothing is copied.",
+            "title": "Bring your instances over",
+            "none": {
+                "body": "Browse to a Prism, CurseForge, or Modrinth instances folder. Packs are linked in place — nothing is copied.",
+                "title": "No launchers detected automatically."
+            }
+        },
+        "language": {
+            "subtitle": "We remember this for the whole launcher.",
+            "title": "Pick your language"
+        },
+        "nav": {
+            "back": "Back",
+            "continue": "Continue",
+            "skip": "Skip",
+            "startPlaying": "Start playing"
+        },
+        "summary": {
+            "account": "Account",
+            "folders": "{count} folder(s)",
+            "language": "Language",
+            "linkingFrom": "Linking packs from",
+            "noneSet": "none set",
+            "nothing": "nothing"
+        },
+        "welcome": {
+            "subtitle": "Minecraft, tailored to you. This takes about a minute.",
+            "title": "Welcome to Comet"
+        }
+    },
+    "server": {
+        "addOne": "Add one",
+        "addServer": "Add Server",
+        "copyAddress": "Copy address",
+        "emptyTitle": "No servers yet",
+        "javaManagedBanner": "Java is managed by Comet — the server uses a launcher-installed runtime, not your system JDK.",
+        "join": "Join",
+        "joining": "Starting…",
+        "newServer": "New server",
+        "playOnTitle": "Play on {name}",
+        "removeAria": "Remove server",
+        "slotsFull": "All {count} quick-launch slots used — remove one to add another.",
+        "star": "Star",
+        "start": "Start",
+        "stop": "Stop",
+        "unstar": "Unstar",
+        "detail": {
+            "backAria": "Back to servers",
+            "loading": "Loading server…"
+        },
+        "empty": {
+            "hint": "Paper, Purpur or vanilla — pick software and Comet downloads the rest.",
+            "title": "No servers yet"
+        },
+        "error": {
+            "launchFailed": "Could not launch.",
+            "noModpackSelected": "Pick a modpack on the launch pad first.",
+            "startFailed": "Failed to start."
+        },
+        "status": {
+            "offline": "Offline",
+            "pinging": "Pinging…"
+        }
+    },
+    "settings": {
+        "gameTab": "Spel",
+        "general": "Algemeen",
+        "language": "Taal",
+        "loading": "Loading settings…",
+        "title": "Instellingen",
+        "about": {
+            "branch": "Branch",
+            "latestSeen": "Latest seen",
+            "none": "—",
+            "runSetup": "Run setup",
+            "setupHint": "Walk through language, imports and accounts again.",
+            "tab": "Over",
+            "version": "Version"
+        },
+        "advanced": {
+            "curseforgeHint": "Browsing CurseForge already works. Otherwise, paste your own from console.curseforge.com to use it instead; clearing the field falls back to the bundled one.",
+            "curseforgePlaceholder": "Using the bundled one…",
+            "relayHint": "Where \"Go live\" gets its public address. Leave blank for the default host.",
+            "show": "Show advanced options",
+            "showDesc": "Settings that can break things if they're wrong.",
+            "tab": "Geavanceerd"
+        },
+        "branch": {
+            "beta": "Beta",
+            "developer": "Developer",
+            "hint": "Beta and developer builds ship earlier and break more often.",
+            "stable": "Stable"
+        },
+        "cardAppearance": {
+            "compact": "Compact",
+            "description": "Modern met grote afbeeldingen; compact is het klassieke raster; lijst is een compacte rij.",
+            "list": "Lijst",
+            "modern": "Modern"
+        },
+        "crashes": {
+            "autoFix": "Fix obvious crashes automatically",
+            "autoFixDesc": "Applies the top suggestion — usually disabling an incompatible mod — before showing the report.",
+            "minimise": "Minimise while playing",
+            "minimiseDesc": "Frees up the machine for Minecraft; the launcher comes back when the game closes."
+        },
+        "folders": {
+            "change": "Change",
+            "defaultPath": "App data folder (default)",
+            "gameDirectory": "Game directory",
+            "linkBrowse": "Browse and link…",
+            "linkHint": "Prism, CurseForge, or Modrinth on another drive — linked in place, not copied.",
+            "linkTitle": "Link modpack folder",
+            "openHome": "Launcher folder",
+            "openInstances": "Modpacks",
+            "openLogs": "Logs",
+            "pickerTitle": "Choose modpacks or instances folder",
+            "reset": "Reset"
+        },
+        "memory": {
+            "defaultHint": "Applied to modpacks you create from here on.",
+            "detected": "{total} GB detected · leaving 2 GB for the system",
+            "gigabytes": "{count} GB",
+            "maximum": "Maximum",
+            "minimum": "Minimum"
+        },
+        "presence": {
+            "enabled": "Show Comet on Discord",
+            "showElapsed": "Show time elapsed",
+            "showStatus": "Show current status",
+            "showStatusDesc": "Which modpack or menu you're in.",
+            "showUser": "Show username",
+            "showUserDesc": "Your Minecraft name and skin.",
+            "tab": "Aanwezigheid"
+        },
+        "section": {
+            "advancedOptions": "Advanced",
+            "branch": "Branch",
+            "build": "Build",
+            "cardAppearance": "Kaartweergave",
+            "cardAppearanceDesc": "Hoe modpack- en modkaarten eruitzien op Home, Modpacks en Bladeren.",
+            "crashes": "Crashes",
+            "curseforgeKey": "CurseForge API key",
+            "defaultMemory": "Default memory",
+            "disk": "Disk",
+            "folders": "Folders",
+            "gameWindow": "Game window",
+            "perModpack": "Per modpack",
+            "richPresence": "Rich presence",
+            "serverRelay": "Server relay",
+            "setup": "First-run setup",
+            "updates": "Updates"
+        },
+        "storage": {
+            "breakdown": "mods {mods} · saves {saves} · other {other}",
+            "clearCache": "Clear cache",
+            "diskSummary": "{used} of {total} disk · {free} free",
+            "measuring": "Measuring…",
+            "perModpackEmpty": "No modpacks taking up space yet.",
+            "recalculate": "Recalculate",
+            "tab": "Opslag",
+            "legend": {
+                "cache": "Cache",
+                "free": "Free on disk",
+                "logs": "Logs",
+                "modpacks": "Modpacks"
+            }
+        },
+        "updates": {
+            "available": "{latest} available",
+            "checking": "Checking…",
+            "checkNow": "Check now",
+            "checkOnLaunch": "Check on launch",
+            "checkOnLaunchDesc": "Looks for a newer build at startup.",
+            "upToDate": "Up to date ({current})"
+        },
+        "window": {
+            "fullscreen": "Launch fullscreen",
+            "preset": {
+                "1280x720": "1280 × 720",
+                "1600x900": "1600 × 900",
+                "1920x1080": "1920 × 1080",
+                "854x480": "854 × 480 (default)"
+            }
+        }
+    },
+    "update": {
+        "getBuild": "Get {latest}",
+        "keepPlaying": "Keep playing",
+        "notNow": "Not now"
+    }
+}

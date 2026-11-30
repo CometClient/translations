@@ -1,0 +1,31 @@
+name: Validate
+
+# Every pull request is checked, so a malformed file is caught here rather than
+# in the launcher. Deliberately dependency-free: the check is plain node.
+on:
+    pull_request:
+        paths:
+            - 'locales/**'
+            - 'scripts/**'
+    push:
+        branches: [main]
+        paths:
+            - 'locales/**'
+            - 'scripts/**'
+
+permissions:
+    contents: read
+
+jobs:
+    validate:
+        runs-on: ubuntu-latest
+
+        steps:
+            - uses: actions/checkout@v4
+
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: '20'
+
+            - name: Check the catalogues
+              run: node scripts/validate.mjs

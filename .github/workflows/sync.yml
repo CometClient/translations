@@ -1,0 +1,71 @@
+name: Sync to the launcher
+
+# This repo is the public front door; CometClient/Launcher is private. When a
+# translation lands on main, copy locales/ into the launcher and commit it, so
+# a contributor never has to touch the private repo.
+#
+# Needs a LAUNCHER_TOKEN secret: a fine-grained PAT with "Contents: Read and
+# write" on CometClient/Launcher. See README.md.
+on:
+    push:
+        branches: [main]
+        paths:
+            - 'locales/**'
+    workflow_dispatch:
+
+# Never let two syncs race each other into the launcher.
+concurrency:
+    group: sync-to-launcher
+    cancel-in-progress: false
+
+permissions:
+    contents: read
+
+jobs:
+    sync:
+        runs-on: ubuntu-latest
+
+        steps:
+            - uses: actions/checkout@v4
+
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: '20'
+
+            - name: Validate before syncing
+              run: node scripts/validate.mjs
+
+            - name: Check the token is configured
+              env:
+                  TOKEN: ${{ secrets.LAUNCHER_TOKEN }}
+              run: |
+                  if [ -z "${TOKEN}" ]; then
+                      echo "::error::LAUNCHER_TOKEN is not set. See README.md for how to create it."
+                      exit 1
+                  fi
+
+            - name: Copy locales into CometClient/Launcher
+              env:
+                  TOKEN: ${{ secrets.LAUNCHER_TOKEN }}
+              run: |
+                  set -euo pipefail
+
+                  git clone --depth 1 \
+                      "https://x-access-token:${TOKEN}@github.com/CometClient/Launcher.git" launcher
+
+                  # README.md in src/locales explains that the folder is synced,
+                  # so it is deliberately left out of the mirror.
+                  rsync -a --delete --exclude=README.md locales/ launcher/src/locales/
+
+                  cd launcher
+                  git config user.name "comet-translations"
+                  git config user.email "translations@users.noreply.github.com"
+                  git add src/locales
+
+                  if git diff --cached --quiet; then
+                      echo "The launcher already has these translations; nothing to do."
+                      exit 0
+                  fi
+
+                  git commit -m "chore(i18n): sync translations from CometClient/translations@${GITHUB_SHA:0:7}"
+                  git push origin HEAD:production
