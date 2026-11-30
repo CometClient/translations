@@ -85,4 +85,4 @@ node scripts/validate.mjs
 No install needed. It reports untranslated keys as notes (harmless) and
 structural problems as errors (the pull request will fail).
 
-MIT
+MPL-2.0 license
