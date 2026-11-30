@@ -1,0 +1,30 @@
+name: Drift check
+
+# Keys the launcher has that this repository does not, so nobody can translate
+# them. The launcher has its own check for this, but its Actions are blocked by
+# a billing problem — this repository is public, so its Actions are free and
+# this is the copy that actually runs.
+on:
+    schedule:
+        - cron: '0 6 * * *'
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+jobs:
+    drift:
+        runs-on: ubuntu-latest
+
+        steps:
+            - uses: actions/checkout@v4
+
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: '20'
+
+            - name: Compare against the launcher
+              env:
+                  # Read-only is enough here; the sync workflow needs write.
+                  LAUNCHER_TOKEN: ${{ secrets.LAUNCHER_TOKEN }}
+              run: node scripts/drift.mjs
