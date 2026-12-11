@@ -34,6 +34,9 @@ const flatten = (tree, prefix = '', out = {}) => {
     for (const [key, value] of Object.entries(tree)) {
         const path = prefix ? `${prefix}.${key}` : key
 
+        // File info, not a string anyone translates.
+        if (!prefix && key === '_meta') continue
+
         if (typeof value === 'string') out[path] = value
         else if (value && typeof value === 'object') flatten(value, path, out)
         else out[path] = value
@@ -43,8 +46,9 @@ const flatten = (tree, prefix = '', out = {}) => {
 }
 
 /**
- * The comment header is everything before the first brace. JSON has no syntax
- * for comments, so it has to come off before parsing.
+ * Files carry their info in a leading "_meta" object, which is ordinary JSON.
+ * Older files used a comment header instead (everything before the first
+ * brace), so anything before the brace is cut off and both styles still parse.
  */
 const parse = (source) => {
     const start = source.indexOf('{')
@@ -54,7 +58,17 @@ const parse = (source) => {
     return JSON.parse(source.slice(start))
 }
 
-const readHeader = (source) => {
+const readHeader = (source, tree) => {
+    const meta = tree._meta
+
+    if (meta && typeof meta === 'object') {
+        return {
+            language: meta.language,
+            revised: meta.revised,
+            editor: meta.editor,
+        }
+    }
+
     const header = source.slice(0, source.indexOf('{'))
     const field = (name) =>
         header.match(new RegExp(`^//\\s*${name}:\\s*(.+)$`, 'm'))?.[1]?.trim()
@@ -91,19 +105,19 @@ for (const name of files) {
         continue
     }
 
-    const header = readHeader(source)
+    const header = readHeader(source, tree)
 
-    if (!header.language) problems.push(`${where}: header is missing "language"`)
+    if (!header.language) problems.push(`${where}: "_meta" is missing "language"`)
     else if (header.language !== code)
         problems.push(
-            `${where}: header says language "${header.language}" but the file is "${code}"`,
+            `${where}: "_meta" says language "${header.language}" but the file is "${code}"`,
         )
 
-    if (!header.revised) problems.push(`${where}: header is missing "revised"`)
+    if (!header.revised) problems.push(`${where}: "_meta" is missing "revised"`)
     else if (!/^\d{4}-\d{2}-\d{2}$/.test(header.revised))
         problems.push(`${where}: "revised" should be YYYY-MM-DD, got "${header.revised}"`)
 
-    if (!header.editor) problems.push(`${where}: header is missing "editor"`)
+    if (!header.editor) problems.push(`${where}: "_meta" is missing "editor"`)
 
     const flat = flatten(tree)
     const conflicts = findConflicts(Object.keys(flat))

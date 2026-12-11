@@ -1,15 +1,9 @@
-// Comet Launcher translations
-//
-// language:  de
-// revised:   2026-11-30
-// editor:    theo
-//
-// Keys are nested, and code addresses one by its dotted path, e.g.
-//   t('settings.window.fullscreen')
-//
-// This header is stripped before the file is loaded, so it is safe to
-// edit by hand. Please do not remove the three lines above it.
 {
+    "_meta": {
+        "language": "de",
+        "revised": "2026-12-10",
+        "editor": "theo"
+    },
     "account": {
         "none": "Noch kein Konto",
         "signIn": "Anmelden",
@@ -184,6 +178,27 @@
             "unknown": "unknown",
             "yearsAgo": "{years}y ago",
             "yesterday": "yesterday"
+        },
+        "backToBrowse": "Zurück zu den Modpacks",
+        "madeBy": "Von {author}",
+        "madeByShort": "Von",
+        "packBundled": "Dieses Modpack enthält {count} Mods.",
+        "packLoading": "Details werden geladen…",
+        "packMods": "Mods",
+        "packNoImages": "Keine Screenshots für dieses Pack.",
+        "packNoList": "Die Mod-Liste dieses Packs konnte nicht gelesen werden.",
+        "sort": {
+            "auto": "Standardreihenfolge",
+            "label": "Sortieren nach",
+            "relevance": "Relevanz",
+            "downloads": "Meistgeladen",
+            "follows": "Meistverfolgt",
+            "newest": "Neueste",
+            "updated": "Zuletzt aktualisiert"
+        },
+        "stop": "Stopp",
+        "version": {
+            "all": "Alle Versionen"
         }
     },
     "nav": {
@@ -409,8 +424,16 @@
         }
     },
     "update": {
+        "available": "Update verfügbar",
+        "channel": "Kanal",
         "getBuild": "Get {latest}",
+        "installed": "Installiert",
         "keepPlaying": "Keep playing",
-        "notNow": "Not now"
+        "noNotes": "Keine Versionshinweise für diesen Build.",
+        "notNow": "Not now",
+        "now": "Jetzt aktualisieren",
+        "openPage": "Download-Seite öffnen",
+        "startingInstaller": "Installer wird gestartet",
+        "whatsNew": "Neuerungen"
     }
 }

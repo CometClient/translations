@@ -1,15 +1,9 @@
-// Comet Launcher translations
-//
-// language:  ja
-// revised:   2026-11-30
-// editor:    theo
-//
-// Keys are nested, and code addresses one by its dotted path, e.g.
-//   t('settings.window.fullscreen')
-//
-// This header is stripped before the file is loaded, so it is safe to
-// edit by hand. Please do not remove the three lines above it.
 {
+    "_meta": {
+        "language": "ja",
+        "revised": "2026-12-10",
+        "editor": "theo"
+    },
     "account": {
         "none": "アカウントなし",
         "signIn": "サインイン",
@@ -184,6 +178,27 @@
             "unknown": "unknown",
             "yearsAgo": "{years}y ago",
             "yesterday": "yesterday"
+        },
+        "backToBrowse": "モッドパックに戻る",
+        "madeBy": "作者: {author}",
+        "madeByShort": "作者:",
+        "packBundled": "このモッドパックには {count} 個のMODが含まれています。",
+        "packLoading": "詳細を読み込み中…",
+        "packMods": "MOD",
+        "packNoImages": "このパックのスクリーンショットはありません。",
+        "packNoList": "このパックのMOD一覧を読み込めませんでした。",
+        "sort": {
+            "auto": "既定の順序",
+            "label": "並べ替え",
+            "relevance": "関連度",
+            "downloads": "ダウンロード数順",
+            "follows": "フォロー数順",
+            "newest": "新着順",
+            "updated": "最近更新順"
+        },
+        "stop": "停止",
+        "version": {
+            "all": "すべてのバージョン"
         }
     },
     "nav": {
@@ -409,8 +424,16 @@
         }
     },
     "update": {
+        "available": "アップデートがあります",
+        "channel": "チャンネル",
         "getBuild": "Get {latest}",
+        "installed": "インストール済み",
         "keepPlaying": "Keep playing",
-        "notNow": "Not now"
+        "noNotes": "このビルドのリリースノートはありません。",
+        "notNow": "Not now",
+        "now": "今すぐ更新",
+        "openPage": "ダウンロードページを開く",
+        "startingInstaller": "インストーラーを起動中",
+        "whatsNew": "新機能"
     }
 }

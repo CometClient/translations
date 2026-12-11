@@ -25,19 +25,13 @@ Adding a language means adding `locales/<code>.json`, where `<code>` is a
 
 ## What a file looks like
 
-```jsonc
-// Comet Launcher translations
-//
-// language:  de
-// revised:   2026-11-30
-// editor:    your-github-name
-//
-// Keys are nested, and code addresses one by its dotted path, e.g.
-//   t('settings.window.fullscreen')
-//
-// This header is stripped before the file is loaded, so it is safe to
-// edit by hand. Please do not remove the three lines above it.
+```json
 {
+    "_meta": {
+        "language": "de",
+        "revised": "2026-12-10",
+        "editor": "your-github-name"
+    },
     "settings": {
         "window": {
             "fullscreen": "Vollbild starten"
@@ -49,9 +43,9 @@ Adding a language means adding `locales/<code>.json`, where `<code>` is a
 The code asks for `settings.window.fullscreen`; nesting is just how the file
 stays readable. `en.json` uses exactly the same structure.
 
-### The header
+### The `_meta` block
 
-Three fields, at the top, in a comment:
+Three fields, at the top of the file:
 
 | Field      | Meaning                                              |
 | ---------- | ---------------------------------------------------- |
@@ -60,7 +54,10 @@ Three fields, at the top, in a comment:
 | `editor`   | Your GitHub handle, so you get credit and can be asked about it. |
 
 Update all three when you change a file. A check runs on every pull request and
-will tell you if one is missing or malformed.
+will tell you if one is missing or malformed. `_meta` is plain JSON, so editors
+don't flag it, and the launcher drops it when loading; it is never translated.
+Older files used a `//` comment header for the same three fields, and the
+launcher and the checks still read that form.
 
 ## Rules
 

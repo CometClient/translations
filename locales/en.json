@@ -1,15 +1,9 @@
-// Comet Launcher translations
-//
-// language:  en
-// revised:   2026-11-30
-// editor:    theo
-//
-// Keys are nested, and code addresses one by its dotted path, e.g.
-//   t('settings.window.fullscreen')
-//
-// This header is stripped before the file is loaded, so it is safe to
-// edit by hand. Please do not remove the three lines above it.
 {
+    "_meta": {
+        "language": "en",
+        "revised": "2026-12-10",
+        "editor": "theo"
+    },
     "account": {
         "none": "No account yet",
         "signIn": "Sign in",
@@ -201,6 +195,27 @@
             "unknown": "unknown",
             "yearsAgo": "{years}y ago",
             "yesterday": "yesterday"
+        },
+        "backToBrowse": "Back to modpacks",
+        "madeBy": "Made by {author}",
+        "madeByShort": "Made by",
+        "packBundled": "This modpack is bundled with {count} mods.",
+        "packLoading": "Loading details…",
+        "packMods": "Mods",
+        "packNoImages": "No screenshots for this pack.",
+        "packNoList": "Couldn't read this pack's mod list.",
+        "sort": {
+            "auto": "Default order",
+            "label": "Sort by",
+            "relevance": "Relevance",
+            "downloads": "Most downloaded",
+            "follows": "Most followed",
+            "newest": "Newest",
+            "updated": "Recently updated"
+        },
+        "stop": "Stop",
+        "version": {
+            "all": "All versions"
         }
     },
     "nav": {
@@ -488,20 +503,28 @@
         }
     },
     "update": {
+        "available": "Update available",
+        "channel": "Channel",
         "downloading": "Downloading update",
         "downloadingProgress": "Downloading… {percent}%",
         "getBuild": "Get {latest}",
         "installHintBrowser": "Open the installer in your browser to finish.",
         "installHintRestart": "Restart Comet when you are ready.",
+        "installed": "Installed",
         "installing": "Verifying and preparing install…",
         "keepPlaying": "Keep playing",
         "later": "Later",
+        "noNotes": "No release notes for this build.",
         "notNow": "Not now",
+        "now": "Update now",
+        "openPage": "Open download page",
         "ready": "Update ready",
         "remindLater": "Remind me later",
         "restartLater": "Restart later",
         "simulated": "Simulated update",
+        "startingInstaller": "Starting the installer",
         "titleReady": "Version {latest}",
-        "titleUpdating": "Updating to {latest}"
+        "titleUpdating": "Updating to {latest}",
+        "whatsNew": "What's new"
     }
 }

@@ -1,15 +1,9 @@
-// Comet Launcher translations
-//
-// language:  nl
-// revised:   2026-11-30
-// editor:    theo
-//
-// Keys are nested, and code addresses one by its dotted path, e.g.
-//   t('settings.window.fullscreen')
-//
-// This header is stripped before the file is loaded, so it is safe to
-// edit by hand. Please do not remove the three lines above it.
 {
+    "_meta": {
+        "language": "nl",
+        "revised": "2026-12-10",
+        "editor": "theo"
+    },
     "account": {
         "none": "Nog geen account",
         "signIn": "Inloggen",
@@ -184,6 +178,27 @@
             "unknown": "unknown",
             "yearsAgo": "{years}y ago",
             "yesterday": "yesterday"
+        },
+        "backToBrowse": "Terug naar modpacks",
+        "madeBy": "Door {author}",
+        "madeByShort": "Door",
+        "packBundled": "Deze modpack bevat {count} mods.",
+        "packLoading": "Details laden…",
+        "packMods": "Mods",
+        "packNoImages": "Geen screenshots voor deze pack.",
+        "packNoList": "De modlijst van deze pack kon niet worden gelezen.",
+        "sort": {
+            "auto": "Standaardvolgorde",
+            "label": "Sorteren op",
+            "relevance": "Relevantie",
+            "downloads": "Meest gedownload",
+            "follows": "Meest gevolgd",
+            "newest": "Nieuwste",
+            "updated": "Recent bijgewerkt"
+        },
+        "stop": "Stoppen",
+        "version": {
+            "all": "Alle versies"
         }
     },
     "nav": {
@@ -409,8 +424,16 @@
         }
     },
     "update": {
+        "available": "Update beschikbaar",
+        "channel": "Kanaal",
         "getBuild": "Get {latest}",
+        "installed": "Geïnstalleerd",
         "keepPlaying": "Keep playing",
-        "notNow": "Not now"
+        "noNotes": "Geen release-opmerkingen voor deze build.",
+        "notNow": "Not now",
+        "now": "Nu bijwerken",
+        "openPage": "Downloadpagina openen",
+        "startingInstaller": "Installatieprogramma wordt gestart",
+        "whatsNew": "Wat is er nieuw"
     }
 }

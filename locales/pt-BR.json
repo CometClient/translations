@@ -1,15 +1,9 @@
-// Comet Launcher translations
-//
-// language:  pt-BR
-// revised:   2026-11-30
-// editor:    theo
-//
-// Keys are nested, and code addresses one by its dotted path, e.g.
-//   t('settings.window.fullscreen')
-//
-// This header is stripped before the file is loaded, so it is safe to
-// edit by hand. Please do not remove the three lines above it.
 {
+    "_meta": {
+        "language": "pt-BR",
+        "revised": "2026-12-10",
+        "editor": "theo"
+    },
     "account": {
         "none": "Nenhuma conta ainda",
         "signIn": "Entrar",
@@ -184,6 +178,27 @@
             "unknown": "unknown",
             "yearsAgo": "{years}y ago",
             "yesterday": "yesterday"
+        },
+        "backToBrowse": "Voltar aos modpacks",
+        "madeBy": "Por {author}",
+        "madeByShort": "Por",
+        "packBundled": "Este modpack inclui {count} mods.",
+        "packLoading": "Carregando detalhes…",
+        "packMods": "Mods",
+        "packNoImages": "Nenhuma captura de tela para este pack.",
+        "packNoList": "Não foi possível ler a lista de mods deste pack.",
+        "sort": {
+            "auto": "Ordem padrão",
+            "label": "Ordenar por",
+            "relevance": "Relevância",
+            "downloads": "Mais baixados",
+            "follows": "Mais seguidos",
+            "newest": "Mais recentes",
+            "updated": "Atualizados recentemente"
+        },
+        "stop": "Parar",
+        "version": {
+            "all": "Todas as versões"
         }
     },
     "nav": {
@@ -409,8 +424,16 @@
         }
     },
     "update": {
+        "available": "Atualização disponível",
+        "channel": "Canal",
         "getBuild": "Get {latest}",
+        "installed": "Instalada",
         "keepPlaying": "Keep playing",
-        "notNow": "Not now"
+        "noNotes": "Sem notas de versão para esta build.",
+        "notNow": "Not now",
+        "now": "Atualizar agora",
+        "openPage": "Abrir a página de download",
+        "startingInstaller": "Iniciando o instalador",
+        "whatsNew": "Novidades"
     }
 }

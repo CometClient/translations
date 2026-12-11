@@ -24,6 +24,9 @@ const parse = (source) => JSON.parse(source.slice(source.indexOf('{')))
 
 const flatten = (tree, prefix = '', out = new Set()) => {
     for (const [key, value] of Object.entries(tree)) {
+        // File info, not a string anyone translates.
+        if (!prefix && key === '_meta') continue
+
         const path = prefix ? `${prefix}.${key}` : key
 
         if (typeof value === 'string') out.add(path)

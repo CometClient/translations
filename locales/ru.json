@@ -1,15 +1,9 @@
-// Comet Launcher translations
-//
-// language:  ru
-// revised:   2026-11-30
-// editor:    theo
-//
-// Keys are nested, and code addresses one by its dotted path, e.g.
-//   t('settings.window.fullscreen')
-//
-// This header is stripped before the file is loaded, so it is safe to
-// edit by hand. Please do not remove the three lines above it.
 {
+    "_meta": {
+        "language": "ru",
+        "revised": "2026-12-10",
+        "editor": "theo"
+    },
     "account": {
         "none": "Аккаунта пока нет",
         "signIn": "Войти",
@@ -184,6 +178,27 @@
             "unknown": "unknown",
             "yearsAgo": "{years}y ago",
             "yesterday": "yesterday"
+        },
+        "backToBrowse": "Назад к сборкам",
+        "madeBy": "Автор: {author}",
+        "madeByShort": "Автор:",
+        "packBundled": "В этой сборке {count} модов.",
+        "packLoading": "Загрузка подробностей…",
+        "packMods": "Моды",
+        "packNoImages": "У этой сборки нет скриншотов.",
+        "packNoList": "Не удалось прочитать список модов этой сборки.",
+        "sort": {
+            "auto": "Порядок по умолчанию",
+            "label": "Сортировка",
+            "relevance": "По релевантности",
+            "downloads": "Больше всего загрузок",
+            "follows": "Больше всего подписчиков",
+            "newest": "Новые",
+            "updated": "Недавно обновлённые"
+        },
+        "stop": "Остановить",
+        "version": {
+            "all": "Все версии"
         }
     },
     "nav": {
@@ -409,8 +424,16 @@
         }
     },
     "update": {
+        "available": "Доступно обновление",
+        "channel": "Канал",
         "getBuild": "Get {latest}",
+        "installed": "Установлено",
         "keepPlaying": "Keep playing",
-        "notNow": "Not now"
+        "noNotes": "Для этой сборки нет списка изменений.",
+        "notNow": "Not now",
+        "now": "Обновить сейчас",
+        "openPage": "Открыть страницу загрузки",
+        "startingInstaller": "Запуск установщика",
+        "whatsNew": "Что нового"
     }
 }

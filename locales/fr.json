@@ -1,15 +1,9 @@
-// Comet Launcher translations
-//
-// language:  fr
-// revised:   2026-11-30
-// editor:    theo
-//
-// Keys are nested, and code addresses one by its dotted path, e.g.
-//   t('settings.window.fullscreen')
-//
-// This header is stripped before the file is loaded, so it is safe to
-// edit by hand. Please do not remove the three lines above it.
 {
+    "_meta": {
+        "language": "fr",
+        "revised": "2026-12-10",
+        "editor": "theo"
+    },
     "account": {
         "none": "Aucun compte",
         "signIn": "Se connecter",
@@ -184,6 +178,27 @@
             "unknown": "unknown",
             "yearsAgo": "{years}y ago",
             "yesterday": "yesterday"
+        },
+        "backToBrowse": "Retour aux modpacks",
+        "madeBy": "Par {author}",
+        "madeByShort": "Par",
+        "packBundled": "Ce modpack contient {count} mods.",
+        "packLoading": "Chargement des détails…",
+        "packMods": "Mods",
+        "packNoImages": "Aucune capture d'écran pour ce pack.",
+        "packNoList": "Impossible de lire la liste des mods de ce pack.",
+        "sort": {
+            "auto": "Ordre par défaut",
+            "label": "Trier par",
+            "relevance": "Pertinence",
+            "downloads": "Les plus téléchargés",
+            "follows": "Les plus suivis",
+            "newest": "Les plus récents",
+            "updated": "Mis à jour récemment"
+        },
+        "stop": "Arrêter",
+        "version": {
+            "all": "Toutes les versions"
         }
     },
     "nav": {
@@ -409,8 +424,16 @@
         }
     },
     "update": {
+        "available": "Mise à jour disponible",
+        "channel": "Canal",
         "getBuild": "Get {latest}",
+        "installed": "Installée",
         "keepPlaying": "Keep playing",
-        "notNow": "Not now"
+        "noNotes": "Aucune note de version pour cette build.",
+        "notNow": "Not now",
+        "now": "Mettre à jour maintenant",
+        "openPage": "Ouvrir la page de téléchargement",
+        "startingInstaller": "Lancement de l'installateur",
+        "whatsNew": "Nouveautés"
     }
 }
