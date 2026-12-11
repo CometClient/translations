@@ -1,7 +1,7 @@
 {
     "_meta": {
         "language": "ja",
-        "revised": "2026-12-10",
+        "revised": "2026-12-11",
         "editor": "theo"
     },
     "account": {
@@ -182,6 +182,8 @@
         "backToBrowse": "モッドパックに戻る",
         "madeBy": "作者: {author}",
         "madeByShort": "作者:",
+        "details": "モッドパックの詳細",
+        "descriptions": "説明",
         "packBundled": "このモッドパックには {count} 個のMODが含まれています。",
         "packLoading": "詳細を読み込み中…",
         "packMods": "MOD",
@@ -299,6 +301,7 @@
         },
         "status": {
             "offline": "Offline",
+            "online": "オンライン",
             "pinging": "Pinging…"
         }
     },

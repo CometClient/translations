@@ -1,7 +1,7 @@
 {
     "_meta": {
         "language": "nl",
-        "revised": "2026-12-10",
+        "revised": "2026-12-11",
         "editor": "theo"
     },
     "account": {
@@ -182,6 +182,8 @@
         "backToBrowse": "Terug naar modpacks",
         "madeBy": "Door {author}",
         "madeByShort": "Door",
+        "details": "Modpack-details",
+        "descriptions": "Beschrijvingen",
         "packBundled": "Deze modpack bevat {count} mods.",
         "packLoading": "Details laden…",
         "packMods": "Mods",
@@ -299,6 +301,7 @@
         },
         "status": {
             "offline": "Offline",
+            "online": "Online",
             "pinging": "Pinging…"
         }
     },

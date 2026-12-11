@@ -1,7 +1,7 @@
 {
     "_meta": {
         "language": "es",
-        "revised": "2026-12-10",
+        "revised": "2026-12-11",
         "editor": "theo"
     },
     "account": {
@@ -182,6 +182,8 @@
         "backToBrowse": "Volver a los modpacks",
         "madeBy": "De {author}",
         "madeByShort": "De",
+        "details": "Detalles del modpack",
+        "descriptions": "Descripciones",
         "packBundled": "Este modpack incluye {count} mods.",
         "packLoading": "Cargando detalles…",
         "packMods": "Mods",
@@ -299,6 +301,7 @@
         },
         "status": {
             "offline": "Offline",
+            "online": "En línea",
             "pinging": "Pinging…"
         }
     },
