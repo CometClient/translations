@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "ja",
-        "revised": "2026-12-11",
-        "editor": "theo"
+        "revised": "2026-12-14",
+        "editor": "ray"
     },
     "account": {
         "none": "アカウントなし",
@@ -74,7 +74,10 @@
         "recentlyPlayed": "最近プレイした",
         "servers": "サーバー",
         "stop": "Stop",
-        "yourModpacks": "あなたのモッドパック"
+        "yourModpacks": "あなたのモッドパック",
+        "modpackSettings": "Modpack設定",
+        "settings": "設定",
+        "switch": "切り替え"
     },
     "locale": {
         "label": {
@@ -95,7 +98,13 @@
         "filterPlaceholder": "Filter output…",
         "following": "Following",
         "openFolder": "Open the log folder",
-        "paused": "Paused"
+        "paused": "Paused",
+        "filter": {
+            "all": "すべて",
+            "error": "エラー",
+            "info": "情報",
+            "warn": "警告"
+        }
     },
     "mods": {
         "changeVersion": "Change version",
@@ -149,7 +158,8 @@
                 "browse": "Browse",
                 "installed": "Installed ({count})",
                 "settings": "Settings"
-            }
+            },
+            "openFolder": "フォルダを開く"
         },
         "empty": {
             "hint": "Create one, import a pack, or browse the community.",
@@ -414,7 +424,8 @@
             "checkNow": "Check now",
             "checkOnLaunch": "Check on launch",
             "checkOnLaunchDesc": "Looks for a newer build at startup.",
-            "upToDate": "Up to date ({current})"
+            "upToDate": "Up to date ({current})",
+            "failed": "アップデートサービスに接続できませんでした。"
         },
         "window": {
             "fullscreen": "Launch fullscreen",

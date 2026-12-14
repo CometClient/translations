@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "ru",
-        "revised": "2026-12-11",
-        "editor": "theo"
+        "revised": "2026-12-14",
+        "editor": "ray"
     },
     "account": {
         "none": "Аккаунта пока нет",
@@ -74,7 +74,10 @@
         "recentlyPlayed": "Недавно играли",
         "servers": "Серверы",
         "stop": "Stop",
-        "yourModpacks": "Ваши модпаки"
+        "yourModpacks": "Ваши модпаки",
+        "modpackSettings": "Настройки сборки",
+        "settings": "Настройки",
+        "switch": "Сменить"
     },
     "locale": {
         "label": {
@@ -95,7 +98,13 @@
         "filterPlaceholder": "Filter output…",
         "following": "Following",
         "openFolder": "Open the log folder",
-        "paused": "Paused"
+        "paused": "Paused",
+        "filter": {
+            "all": "Все",
+            "error": "Ошибки",
+            "info": "Инфо",
+            "warn": "Предупреждения"
+        }
     },
     "mods": {
         "changeVersion": "Change version",
@@ -149,7 +158,8 @@
                 "browse": "Browse",
                 "installed": "Installed ({count})",
                 "settings": "Settings"
-            }
+            },
+            "openFolder": "Открыть папку"
         },
         "empty": {
             "hint": "Create one, import a pack, or browse the community.",
@@ -414,7 +424,8 @@
             "checkNow": "Check now",
             "checkOnLaunch": "Check on launch",
             "checkOnLaunchDesc": "Looks for a newer build at startup.",
-            "upToDate": "Up to date ({current})"
+            "upToDate": "Up to date ({current})",
+            "failed": "Не удалось связаться со службой обновлений."
         },
         "window": {
             "fullscreen": "Launch fullscreen",

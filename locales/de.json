@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "de",
-        "revised": "2026-12-11",
-        "editor": "theo"
+        "revised": "2026-12-14",
+        "editor": "ray"
     },
     "account": {
         "none": "Noch kein Konto",
@@ -74,7 +74,10 @@
         "recentlyPlayed": "Zuletzt gespielt",
         "servers": "Server",
         "stop": "Stoppen",
-        "yourModpacks": "Deine Modpacks"
+        "yourModpacks": "Deine Modpacks",
+        "modpackSettings": "Modpack-Einstellungen",
+        "settings": "Einstellungen",
+        "switch": "Wechseln"
     },
     "locale": {
         "label": {
@@ -95,7 +98,13 @@
         "filterPlaceholder": "Filter output…",
         "following": "Following",
         "openFolder": "Open the log folder",
-        "paused": "Paused"
+        "paused": "Paused",
+        "filter": {
+            "all": "Alle",
+            "error": "Fehler",
+            "info": "Info",
+            "warn": "Warnungen"
+        }
     },
     "mods": {
         "changeVersion": "Change version",
@@ -149,7 +158,8 @@
                 "browse": "Browse",
                 "installed": "Installed ({count})",
                 "settings": "Settings"
-            }
+            },
+            "openFolder": "Ordner öffnen"
         },
         "empty": {
             "hint": "Create one, import a pack, or browse the community.",
@@ -414,7 +424,8 @@
             "checkNow": "Check now",
             "checkOnLaunch": "Check on launch",
             "checkOnLaunchDesc": "Looks for a newer build at startup.",
-            "upToDate": "Up to date ({current})"
+            "upToDate": "Up to date ({current})",
+            "failed": "Der Update-Dienst war nicht erreichbar."
         },
         "window": {
             "fullscreen": "Launch fullscreen",

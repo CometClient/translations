@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "en",
-        "revised": "2026-12-11",
-        "editor": "theo"
+        "revised": "2026-12-14",
+        "editor": "ray"
     },
     "account": {
         "none": "No account yet",
@@ -74,7 +74,10 @@
         "recentlyPlayed": "Recently played",
         "servers": "Servers",
         "stop": "Stop",
-        "yourModpacks": "Your Modpacks"
+        "yourModpacks": "Your Modpacks",
+        "modpackSettings": "Modpack settings",
+        "settings": "Settings",
+        "switch": "Switch"
     },
     "locale": {
         "label": {
@@ -95,7 +98,13 @@
         "filterPlaceholder": "Filter output…",
         "following": "Following",
         "openFolder": "Open the log folder",
-        "paused": "Paused"
+        "paused": "Paused",
+        "filter": {
+            "all": "All",
+            "error": "Errors",
+            "info": "Info",
+            "warn": "Warnings"
+        }
     },
     "mods": {
         "changeVersion": "Change version",
@@ -150,7 +159,8 @@
                 "installed": "Mods ({count})",
                 "overview": "Overview",
                 "settings": "Settings"
-            }
+            },
+            "openFolder": "Open folder"
         },
         "empty": {
             "hint": "Create one, import a pack, or browse the community.",
@@ -470,7 +480,8 @@
             "richPresence": "Rich presence",
             "serverRelay": "Server relay",
             "setup": "First-run setup",
-            "updates": "Updates"
+            "updates": "Updates",
+            "windowStyle": "Window style"
         },
         "storage": {
             "breakdown": "mods {mods} · saves {saves} · other {other}",
@@ -493,7 +504,8 @@
             "checkNow": "Check now",
             "checkOnLaunch": "Check on launch",
             "checkOnLaunchDesc": "Looks for a newer build at startup.",
-            "upToDate": "Up to date ({current})"
+            "upToDate": "Up to date ({current})",
+            "failed": "Could not reach the update service."
         },
         "window": {
             "fullscreen": "Launch fullscreen",
@@ -503,6 +515,10 @@
                 "1920x1080": "1920 × 1080",
                 "854x480": "854 × 480 (default)"
             }
+        },
+        "windowStyle": {
+            "rounded": "Rounded corners",
+            "roundedDesc": "Round the launcher window's corners. Turn this off for sharp, square corners."
         }
     },
     "update": {

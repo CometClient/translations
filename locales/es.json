@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "es",
-        "revised": "2026-12-11",
-        "editor": "theo"
+        "revised": "2026-12-14",
+        "editor": "ray"
     },
     "account": {
         "none": "Sin cuenta todavía",
@@ -74,7 +74,10 @@
         "recentlyPlayed": "Jugado recientemente",
         "servers": "Servidores",
         "stop": "Detener",
-        "yourModpacks": "Tus modpacks"
+        "yourModpacks": "Tus modpacks",
+        "modpackSettings": "Ajustes del modpack",
+        "settings": "Ajustes",
+        "switch": "Cambiar"
     },
     "locale": {
         "label": {
@@ -95,7 +98,13 @@
         "filterPlaceholder": "Filter output…",
         "following": "Following",
         "openFolder": "Open the log folder",
-        "paused": "Paused"
+        "paused": "Paused",
+        "filter": {
+            "all": "Todo",
+            "error": "Errores",
+            "info": "Info",
+            "warn": "Advertencias"
+        }
     },
     "mods": {
         "changeVersion": "Change version",
@@ -149,7 +158,8 @@
                 "browse": "Browse",
                 "installed": "Installed ({count})",
                 "settings": "Settings"
-            }
+            },
+            "openFolder": "Abrir carpeta"
         },
         "empty": {
             "hint": "Create one, import a pack, or browse the community.",
@@ -414,7 +424,8 @@
             "checkNow": "Check now",
             "checkOnLaunch": "Check on launch",
             "checkOnLaunchDesc": "Looks for a newer build at startup.",
-            "upToDate": "Up to date ({current})"
+            "upToDate": "Up to date ({current})",
+            "failed": "No se pudo contactar con el servicio de actualizaciones."
         },
         "window": {
             "fullscreen": "Launch fullscreen",
