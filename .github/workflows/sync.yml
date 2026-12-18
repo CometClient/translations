@@ -1,11 +1,11 @@
 name: Sync to the launcher
 
-# This repo is the public front door; CometClient/Launcher is private. When a
-# translation lands on main, copy locales/ into the launcher and commit it, so
-# a contributor never has to touch the private repo.
+# This repo is the public front door; CometClient/Launcher-Rust is the launcher.
+# When a translation lands on main, copy locales/ into the launcher and commit
+# it, so a contributor never has to touch the private repo.
 #
 # Needs a LAUNCHER_TOKEN secret: a fine-grained PAT with "Contents: Read and
-# write" on CometClient/Launcher. See README.md.
+# write" on CometClient/Launcher-Rust. See README.md.
 on:
     push:
         branches: [main]
@@ -44,23 +44,23 @@ jobs:
                       exit 1
                   fi
 
-            - name: Copy locales into CometClient/Launcher
+            - name: Copy locales into CometClient/Launcher-Rust
               env:
                   TOKEN: ${{ secrets.LAUNCHER_TOKEN }}
               run: |
                   set -euo pipefail
 
                   git clone --depth 1 \
-                      "https://x-access-token:${TOKEN}@github.com/CometClient/Launcher.git" launcher
+                      "https://x-access-token:${TOKEN}@github.com/CometClient/Launcher-Rust.git" launcher
 
                   # README.md in src/locales explains that the folder is synced,
                   # so it is deliberately left out of the mirror.
-                  rsync -a --delete --exclude=README.md locales/ launcher/src/locales/
+                  rsync -a --delete --exclude=README.md locales/ launcher/apps/desktop-tauri/src/locales/
 
                   cd launcher
                   git config user.name "comet-translations"
                   git config user.email "translations@users.noreply.github.com"
-                  git add src/locales
+                  git add apps/desktop-tauri/src/locales
 
                   if git diff --cached --quiet; then
                       echo "The launcher already has these translations; nothing to do."
@@ -68,4 +68,4 @@ jobs:
                   fi
 
                   git commit -m "chore(i18n): sync translations from CometClient/translations@${GITHUB_SHA:0:7}"
-                  git push origin HEAD:production
+                  git push origin HEAD:main

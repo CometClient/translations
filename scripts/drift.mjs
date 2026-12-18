@@ -17,8 +17,8 @@ import { fileURLToPath } from 'node:url'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const DIR = join(HERE, '..', 'locales')
-const LAUNCHER = 'CometClient/Launcher'
-const PATH = 'src/locales/en.json'
+const LAUNCHER = 'CometClient/Launcher-Rust'
+const PATH = 'apps/desktop-tauri/src/locales/en.json'
 
 const parse = (source) => JSON.parse(source.slice(source.indexOf('{')))
 
