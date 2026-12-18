@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "ru",
-        "revised": "2026-12-14",
-        "editor": "ray"
+        "revised": "2026-12-18",
+        "editor": "Pasithea0"
     },
     "account": {
         "none": "Аккаунта пока нет",
@@ -42,7 +42,8 @@
         "pagination": {
             "nextAria": "Next page",
             "prevAria": "Previous page"
-        }
+        },
+        "copied": "Скопировано"
     },
     "error": {
         "copyAria": "Copy error details",
@@ -77,7 +78,9 @@
         "yourModpacks": "Ваши модпаки",
         "modpackSettings": "Настройки сборки",
         "settings": "Настройки",
-        "switch": "Сменить"
+        "switch": "Сменить",
+        "recovering": "Читаю отчёт о сбое…",
+        "switchAria": "Сменить модпак"
     },
     "locale": {
         "label": {
@@ -211,7 +214,8 @@
         "stop": "Остановить",
         "version": {
             "all": "Все версии"
-        }
+        },
+        "packScreenshots": "Скриншоты"
     },
     "nav": {
         "captures": "Снимки",
@@ -298,7 +302,12 @@
         "unstar": "Unstar",
         "detail": {
             "backAria": "Back to servers",
-            "loading": "Loading server…"
+            "connected": "Подключено: {count}",
+            "loading": "Loading server…",
+            "private": "Приватный",
+            "public": "Публичный",
+            "starting": "Запуск",
+            "stopping": "Остановка"
         },
         "empty": {
             "hint": "Paper, Purpur or vanilla — pick software and Comet downloads the rest.",
@@ -313,6 +322,70 @@
             "offline": "Offline",
             "online": "В сети",
             "pinging": "Pinging…"
+        },
+        "console": {
+            "commandLabel": "Команда сервера",
+            "jumpToLatest": "К последнему",
+            "send": "Отправить команду",
+            "showLines": "Показать строки"
+        },
+        "create": {
+            "create": "Создать сервер",
+            "memory": "Память",
+            "name": "Название",
+            "next": "Далее",
+            "pickFolder": "Выберите папку для сервера",
+            "port": "Порт",
+            "preparing": "Подготовка",
+            "stepsAria": "Шаги",
+            "title": "Новый сервер",
+            "type": "Тип"
+        },
+        "files": {
+            "empty": "Эта папка пуста.",
+            "format": "Формат",
+            "formatOnSave": "Форматировать при сохранении",
+            "openFailed": "Не удалось открыть {name} как текст.",
+            "root": "Корень сервера",
+            "saveFailed": "Не удалось сохранить {name}.",
+            "saved": "Сохранено",
+            "saving": "Сохранение…",
+            "up": "На уровень выше"
+        },
+        "plugins": {
+            "browse": "Просмотр плагинов",
+            "empty": {
+                "title": "Плагинов пока нет"
+            },
+            "installed": "Установлено",
+            "noResults": {
+                "title": "Плагины не найдены"
+            },
+            "off": "Выкл.",
+            "on": "Вкл.",
+            "searching": "Поиск…",
+            "tab": {
+                "browse": "Обзор"
+            }
+        },
+        "settings": {
+            "copyPath": "Скопировать путь",
+            "danger": "Опасная зона",
+            "delete": "Удалить сервер",
+            "deleting": "Удаление…",
+            "general": "Общие",
+            "keepIt": "Оставить",
+            "memory": "Память",
+            "name": "Название",
+            "port": "Порт",
+            "storage": "Хранилище",
+            "unknown": "Неизвестно"
+        },
+        "tab": {
+            "console": "Консоль",
+            "files": "Файлы",
+            "plugins": "Плагины",
+            "settings": "Настройки"
         }
     },
     "settings": {
