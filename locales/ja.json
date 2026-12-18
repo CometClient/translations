@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "ja",
-        "revised": "2026-12-14",
-        "editor": "ray"
+        "revised": "2026-12-18",
+        "editor": "Pasithea0"
     },
     "account": {
         "none": "アカウントなし",
@@ -42,7 +42,8 @@
         "pagination": {
             "nextAria": "Next page",
             "prevAria": "Previous page"
-        }
+        },
+        "copied": "コピーしました"
     },
     "error": {
         "copyAria": "Copy error details",
@@ -77,7 +78,9 @@
         "yourModpacks": "あなたのモッドパック",
         "modpackSettings": "Modpack設定",
         "settings": "設定",
-        "switch": "切り替え"
+        "switch": "切り替え",
+        "recovering": "クラッシュレポートを解析中…",
+        "switchAria": "Modパックを切り替え"
     },
     "locale": {
         "label": {
@@ -211,7 +214,8 @@
         "stop": "停止",
         "version": {
             "all": "すべてのバージョン"
-        }
+        },
+        "packScreenshots": "スクリーンショット"
     },
     "nav": {
         "captures": "キャプチャ",
@@ -298,7 +302,12 @@
         "unstar": "Unstar",
         "detail": {
             "backAria": "Back to servers",
-            "loading": "Loading server…"
+            "connected": "{count} 人が接続中",
+            "loading": "Loading server…",
+            "private": "非公開",
+            "public": "公開",
+            "starting": "起動中",
+            "stopping": "停止中"
         },
         "empty": {
             "hint": "Paper, Purpur or vanilla — pick software and Comet downloads the rest.",
@@ -313,6 +322,70 @@
             "offline": "Offline",
             "online": "オンライン",
             "pinging": "Pinging…"
+        },
+        "console": {
+            "commandLabel": "サーバーコマンド",
+            "jumpToLatest": "最新へ移動",
+            "send": "コマンドを送信",
+            "showLines": "行を表示"
+        },
+        "create": {
+            "create": "サーバーを作成",
+            "memory": "メモリ",
+            "name": "名前",
+            "next": "次へ",
+            "pickFolder": "サーバーの保存先を選択",
+            "port": "ポート",
+            "preparing": "準備中",
+            "stepsAria": "ステップ",
+            "title": "新しいサーバー",
+            "type": "種類"
+        },
+        "files": {
+            "empty": "このフォルダーは空です。",
+            "format": "フォーマット",
+            "formatOnSave": "保存時に整形",
+            "openFailed": "{name} をテキストとして開けませんでした。",
+            "root": "サーバーのルート",
+            "saveFailed": "{name} を保存できませんでした。",
+            "saved": "保存しました",
+            "saving": "保存中…",
+            "up": "一つ上の階層へ"
+        },
+        "plugins": {
+            "browse": "プラグインを探す",
+            "empty": {
+                "title": "プラグインはまだありません"
+            },
+            "installed": "導入済み",
+            "noResults": {
+                "title": "プラグインが見つかりません"
+            },
+            "off": "オフ",
+            "on": "オン",
+            "searching": "検索中…",
+            "tab": {
+                "browse": "見つける"
+            }
+        },
+        "settings": {
+            "copyPath": "パスをコピー",
+            "danger": "危険な操作",
+            "delete": "サーバーを削除",
+            "deleting": "削除中…",
+            "general": "一般",
+            "keepIt": "そのままにする",
+            "memory": "メモリ",
+            "name": "名前",
+            "port": "ポート",
+            "storage": "ストレージ",
+            "unknown": "不明"
+        },
+        "tab": {
+            "console": "コンソール",
+            "files": "ファイル",
+            "plugins": "プラグイン",
+            "settings": "設定"
         }
     },
     "settings": {

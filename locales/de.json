@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "de",
-        "revised": "2026-12-14",
-        "editor": "ray"
+        "revised": "2026-12-18",
+        "editor": "Pasithea0"
     },
     "account": {
         "none": "Noch kein Konto",
@@ -42,7 +42,8 @@
         "pagination": {
             "nextAria": "Next page",
             "prevAria": "Previous page"
-        }
+        },
+        "copied": "Kopiert"
     },
     "error": {
         "copyAria": "Copy error details",
@@ -77,7 +78,9 @@
         "yourModpacks": "Deine Modpacks",
         "modpackSettings": "Modpack-Einstellungen",
         "settings": "Einstellungen",
-        "switch": "Wechseln"
+        "switch": "Wechseln",
+        "recovering": "Lade Absturzbericht…",
+        "switchAria": "Modpack wechseln"
     },
     "locale": {
         "label": {
@@ -211,7 +214,8 @@
         "stop": "Stopp",
         "version": {
             "all": "Alle Versionen"
-        }
+        },
+        "packScreenshots": "Screenshots"
     },
     "nav": {
         "captures": "Aufnahmen",
@@ -298,7 +302,12 @@
         "unstar": "Unstar",
         "detail": {
             "backAria": "Back to servers",
-            "loading": "Loading server…"
+            "connected": "{count} verbunden",
+            "loading": "Loading server…",
+            "private": "Privat",
+            "public": "Öffentlich",
+            "starting": "Wird gestartet",
+            "stopping": "Wird gestoppt"
         },
         "empty": {
             "hint": "Paper, Purpur or vanilla — pick software and Comet downloads the rest.",
@@ -313,6 +322,70 @@
             "offline": "Offline",
             "online": "Online",
             "pinging": "Pinging…"
+        },
+        "console": {
+            "commandLabel": "Serverbefehl",
+            "jumpToLatest": "Zum Neuesten springen",
+            "send": "Befehl senden",
+            "showLines": "Zeilen anzeigen"
+        },
+        "create": {
+            "create": "Server erstellen",
+            "memory": "Arbeitsspeicher",
+            "name": "Name",
+            "next": "Weiter",
+            "pickFolder": "Wähle, wo der Server gespeichert wird",
+            "port": "Port",
+            "preparing": "Wird vorbereitet",
+            "stepsAria": "Schritte",
+            "title": "Neuer Server",
+            "type": "Typ"
+        },
+        "files": {
+            "empty": "Dieser Ordner ist leer.",
+            "format": "Format",
+            "formatOnSave": "Beim Speichern formatieren",
+            "openFailed": "{name} konnte nicht als Text geöffnet werden.",
+            "root": "Serverstamm",
+            "saveFailed": "{name} konnte nicht gespeichert werden.",
+            "saved": "Gespeichert",
+            "saving": "Wird gespeichert…",
+            "up": "Eine Ebene höher"
+        },
+        "plugins": {
+            "browse": "Plugins durchsuchen",
+            "empty": {
+                "title": "Noch keine Plugins"
+            },
+            "installed": "Installiert",
+            "noResults": {
+                "title": "Keine Plugins gefunden"
+            },
+            "off": "Aus",
+            "on": "An",
+            "searching": "Wird gesucht…",
+            "tab": {
+                "browse": "Durchsuchen"
+            }
+        },
+        "settings": {
+            "copyPath": "Pfad kopieren",
+            "danger": "Gefahrenzone",
+            "delete": "Server löschen",
+            "deleting": "Wird gelöscht…",
+            "general": "Allgemein",
+            "keepIt": "Behalten",
+            "memory": "Arbeitsspeicher",
+            "name": "Name",
+            "port": "Port",
+            "storage": "Speicher",
+            "unknown": "Unbekannt"
+        },
+        "tab": {
+            "console": "Konsole",
+            "files": "Dateien",
+            "plugins": "Plugins",
+            "settings": "Einstellungen"
         }
     },
     "settings": {

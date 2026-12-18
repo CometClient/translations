@@ -1,8 +1,8 @@
 {
     "_meta": {
         "language": "nl",
-        "revised": "2026-12-14",
-        "editor": "ray"
+        "revised": "2026-12-18",
+        "editor": "Pasithea0"
     },
     "account": {
         "none": "Nog geen account",
@@ -42,7 +42,8 @@
         "pagination": {
             "nextAria": "Next page",
             "prevAria": "Previous page"
-        }
+        },
+        "copied": "Gekopieerd"
     },
     "error": {
         "copyAria": "Copy error details",
@@ -77,7 +78,9 @@
         "yourModpacks": "Jouw modpacks",
         "modpackSettings": "Modpack-instellingen",
         "settings": "Instellingen",
-        "switch": "Wisselen"
+        "switch": "Wisselen",
+        "recovering": "Crashrapport wordt gelezen…",
+        "switchAria": "Modpack wisselen"
     },
     "locale": {
         "label": {
@@ -211,7 +214,8 @@
         "stop": "Stoppen",
         "version": {
             "all": "Alle versies"
-        }
+        },
+        "packScreenshots": "Schermafbeeldingen"
     },
     "nav": {
         "captures": "Opnames",
@@ -298,7 +302,12 @@
         "unstar": "Unstar",
         "detail": {
             "backAria": "Back to servers",
-            "loading": "Loading server…"
+            "connected": "{count} verbonden",
+            "loading": "Loading server…",
+            "private": "Privé",
+            "public": "Openbaar",
+            "starting": "Starten",
+            "stopping": "Stoppen"
         },
         "empty": {
             "hint": "Paper, Purpur or vanilla — pick software and Comet downloads the rest.",
@@ -313,6 +322,70 @@
             "offline": "Offline",
             "online": "Online",
             "pinging": "Pinging…"
+        },
+        "console": {
+            "commandLabel": "Serveropdracht",
+            "jumpToLatest": "Naar nieuwste springen",
+            "send": "Opdracht versturen",
+            "showLines": "Regels tonen"
+        },
+        "create": {
+            "create": "Server aanmaken",
+            "memory": "Geheugen",
+            "name": "Naam",
+            "next": "Volgende",
+            "pickFolder": "Kies waar de server moet staan",
+            "port": "Poort",
+            "preparing": "Voorbereiden",
+            "stepsAria": "Stappen",
+            "title": "Nieuwe server",
+            "type": "Type"
+        },
+        "files": {
+            "empty": "Deze map is leeg.",
+            "format": "Opmaak",
+            "formatOnSave": "Opmaken bij opslaan",
+            "openFailed": "{name} kon niet als tekst worden geopend.",
+            "root": "Serverhoofdmap",
+            "saveFailed": "{name} kon niet worden opgeslagen.",
+            "saved": "Opgeslagen",
+            "saving": "Opslaan…",
+            "up": "Een map omhoog"
+        },
+        "plugins": {
+            "browse": "Plugins zoeken",
+            "empty": {
+                "title": "Nog geen plugins"
+            },
+            "installed": "Geïnstalleerd",
+            "noResults": {
+                "title": "Geen plugins gevonden"
+            },
+            "off": "Uit",
+            "on": "Aan",
+            "searching": "Zoeken…",
+            "tab": {
+                "browse": "Bladeren"
+            }
+        },
+        "settings": {
+            "copyPath": "Pad kopiëren",
+            "danger": "Gevarenzone",
+            "delete": "Server verwijderen",
+            "deleting": "Verwijderen…",
+            "general": "Algemeen",
+            "keepIt": "Bewaren",
+            "memory": "Geheugen",
+            "name": "Naam",
+            "port": "Poort",
+            "storage": "Opslag",
+            "unknown": "Onbekend"
+        },
+        "tab": {
+            "console": "Console",
+            "files": "Bestanden",
+            "plugins": "Plugins",
+            "settings": "Instellingen"
         }
     },
     "settings": {
