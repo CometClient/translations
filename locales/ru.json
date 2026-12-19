@@ -1,7 +1,7 @@
 {
     "_meta": {
         "language": "ru",
-        "revised": "2026-12-18",
+        "revised": "2026-12-19",
         "editor": "Pasithea0"
     },
     "account": {
@@ -19,6 +19,20 @@
             "library": "Подготовка библиотеки…",
             "starting": "Запуск Comet…"
         }
+    },
+    "captures": {
+        "allPacks": "Все модпаки",
+        "delete": "Удалить",
+        "deleteConfirm": "Удалить навсегда",
+        "emptyHint": "Нажмите F2 в игре — снимок появится здесь.",
+        "emptyTitle": "Снимков пока нет",
+        "loading": "Загрузка",
+        "next": "Следующий",
+        "previous": "Предыдущий",
+        "showInFolder": "Показать в папке",
+        "subtitle": "Снимки из всех модпаков, новые сначала.",
+        "title": "Снимки",
+        "tooLarge": "Слишком большой для просмотра"
     },
     "catalog": {
         "curseforge": "CurseForge",
@@ -169,9 +183,17 @@
             "title": "No modpacks yet"
         },
         "installed": {
+            "clearFilters": "Сбросить фильтры",
+            "clearSearch": "Очистить поиск",
             "emptyHint": "Browse or add your own jars.",
             "emptyTitle": "No mods installed",
+            "filterAll": "Все",
+            "filterAria": "Фильтр модов",
+            "filterOff": "Отключены",
+            "filterOn": "Включены",
             "loading": "Reading mods folder…",
+            "noMatch": "Подходящих модов нет",
+            "search": "Поиск по модам",
             "tab": "Installed"
         },
         "lastPlayed": {

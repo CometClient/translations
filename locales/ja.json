@@ -1,7 +1,7 @@
 {
     "_meta": {
         "language": "ja",
-        "revised": "2026-12-18",
+        "revised": "2026-12-19",
         "editor": "Pasithea0"
     },
     "account": {
@@ -19,6 +19,20 @@
             "library": "ライブラリを準備中…",
             "starting": "Comet を起動中…"
         }
+    },
+    "captures": {
+        "allPacks": "すべてのModpack",
+        "delete": "削除",
+        "deleteConfirm": "完全に削除",
+        "emptyHint": "ゲーム内でF2を押すと、スクリーンショットがここに表示されます。",
+        "emptyTitle": "キャプチャはまだありません",
+        "loading": "読み込み中",
+        "next": "次へ",
+        "previous": "前へ",
+        "showInFolder": "フォルダーで表示",
+        "subtitle": "すべてのModpackのスクリーンショット（新しい順）。",
+        "title": "キャプチャ",
+        "tooLarge": "大きすぎてプレビューできません"
     },
     "catalog": {
         "curseforge": "CurseForge",
@@ -169,9 +183,17 @@
             "title": "No modpacks yet"
         },
         "installed": {
+            "clearFilters": "フィルターを解除",
+            "clearSearch": "検索をクリア",
             "emptyHint": "Browse or add your own jars.",
             "emptyTitle": "No mods installed",
+            "filterAll": "すべて",
+            "filterAria": "Modを絞り込む",
+            "filterOff": "無効",
+            "filterOn": "有効",
             "loading": "Reading mods folder…",
+            "noMatch": "該当するModはありません",
+            "search": "Modを検索",
             "tab": "Installed"
         },
         "lastPlayed": {

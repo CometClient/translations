@@ -1,7 +1,7 @@
 {
     "_meta": {
         "language": "es",
-        "revised": "2026-12-18",
+        "revised": "2026-12-19",
         "editor": "Pasithea0"
     },
     "account": {
@@ -19,6 +19,20 @@
             "library": "Preparando tu biblioteca…",
             "starting": "Iniciando Comet…"
         }
+    },
+    "captures": {
+        "allPacks": "Todos los modpacks",
+        "delete": "Eliminar",
+        "deleteConfirm": "Eliminar del todo",
+        "emptyHint": "Pulsa F2 en el juego y la captura aparecerá aquí.",
+        "emptyTitle": "Aún no hay capturas",
+        "loading": "Cargando",
+        "next": "Siguiente",
+        "previous": "Anterior",
+        "showInFolder": "Mostrar en la carpeta",
+        "subtitle": "Capturas de todos los modpacks, las más recientes primero.",
+        "title": "Capturas",
+        "tooLarge": "Demasiado grande para la vista previa"
     },
     "catalog": {
         "curseforge": "CurseForge",
@@ -169,9 +183,17 @@
             "title": "No modpacks yet"
         },
         "installed": {
+            "clearFilters": "Quitar filtros",
+            "clearSearch": "Borrar búsqueda",
             "emptyHint": "Browse or add your own jars.",
             "emptyTitle": "No mods installed",
+            "filterAll": "Todos",
+            "filterAria": "Filtrar mods",
+            "filterOff": "Desactivados",
+            "filterOn": "Activados",
             "loading": "Reading mods folder…",
+            "noMatch": "Ningún mod coincide",
+            "search": "Busca en tus mods",
             "tab": "Installed"
         },
         "lastPlayed": {
